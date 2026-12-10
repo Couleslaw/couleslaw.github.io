@@ -12,7 +12,7 @@ Given at: [Seminar on Reckoning](https://www.math.cas.cz/index.php/events/semina
 <details>
 <summary>Abstract</summary>
 
-It is a classical result of Kleinberg (1969) that the statement $\mathsf{RT_2^2}:$ “_every infinite graph contains an infinite clique or an infinite independent set_” cannot be proved in $\mathsf{ZF}$. In this talk, I will introduce several well-known weak forms of the axiom of choice, prove some equivalent formulations and implications between them, and discuss where $\mathsf{RT_2^2}$ and related statements fit into this hierarchy. Namely, we will study Kőnig's lemma, the axioms of dependent choice, countable choice, countable choice from finite sets, choice from $k$-element sets, and Dedekind finiteness.
+It is a classical result of Kleinberg (1969) that the statement $\mathsf{RT_2^2}:$ “every infinite graph contains an infinite clique or an infinite independent set” cannot be proved in $\mathsf{ZF}$. In this talk, I will introduce several well-known weak forms of the axiom of choice, prove some equivalent formulations and implications between them, and discuss where $\mathsf{RT_2^2}$ and related statements fit into this hierarchy. Namely, we will study Kőnig's lemma, the axioms of dependent choice, countable choice, countable choice from finite sets, choice from $k$-element sets, and Dedekind finiteness.
 
 </details>
 
