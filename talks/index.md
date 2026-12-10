@@ -3,7 +3,33 @@ layout: page
 title: Past Talks | Jakub Smolik
 ---
 
+# Future Talks
+
+### 2027/1/6: Ramsey's theorem in the hierarchy of weak choice principles
+
+Given at: [Seminar on Reckoning](https://www.math.cas.cz/index.php/events/seminar/15)
+
+<details>
+<summary>Abstract</summary>
+
+It is a classical result of Kleinberg (1969) that the statement $\mathsf{RT_2^2}:$ “_every infinite graph contains an infinite clique or an infinite independent set_” cannot be proved in $\mathsf{ZF}$. In this talk, I will introduce several well-known weak forms of the axiom of choice, prove some equivalent formulations and implications between them, and discuss where $\mathsf{RT_2^2}$ and related statements fit into this hierarchy. Namely, we will study Kőnig's lemma, the axioms of dependent choice, countable choice, countable choice from finite sets, choice from $k$-element sets, and Dedekind finiteness.
+
+</details>
+
 # Past Talks
+
+### 2026/12/9: Hindman's theorem by combinatorial forcing
+
+Given at: [Selected topics in pigeonholes](https://kam.mff.cuni.cz/~matej/teaching/2627/pigeonholes/)
+
+Materials: [notes](https://raw.githack.com/Couleslaw/my-papers/main/en/Hindman_proof.pdf)
+
+<details>
+<summary>Abstract</summary>
+
+Hindman's theorem states that if $\mathbb{N}$ is finitely colored, there is always some infinite set $A\subseteq \mathbb{N}$ such that all the finite sums of elements of $A$ have the same color. In this talk, I will prove Hindman's theorem by combinatorial forcing. The argument is similar to the one by Baumgartner (1974) and it was explained to me by Jan Hubička.
+
+</details>
 
 ### 2026/11/11: Vopěnka's principle and well-quasi-orderings
 
