@@ -63,7 +63,7 @@ Podle [pravidel pro organizaci studia](https://www.mff.cuni.cz/cs/vnitrni-zalezi
 - 25.11. [cvičení 8](./cv8.pdf), [řešení](./cv8-reseni.pdf) -- testík, úkol
 - 2.12. [cvičení 9](./cv9.pdf), [řešení](./cv9-reseni.pdf) -- testík, úkol
 - 9.12. [cvičení 10](./cv10.pdf), [řešení](./cv10-reseni.pdf) -- testík, úkol
-- 16.12. -- testík, opravná písemka z kombinatorického počítání
+- 16.12. [cvičení 11](./cv11.pdf) -- testík, opravná písemka z kombinatorického počítání
 - 6.1.2027. [cvičení 12](./cv12.pdf) -- testík, opravná písemka z grafů. Pokud bude zájem, tak část cvičení strávíme opakováním na zkoušku.
 
 Dávám také k dispozici nějaké [těžší úlohy](./tezke_ulohy.pdf) pro případ, že byste se během cvičení nudili.
