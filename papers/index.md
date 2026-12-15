@@ -3,10 +3,6 @@ layout: page
 title: Papers | Jakub Smolik
 ---
 
-> The ultimate goal of mathematics is to eliminate all need for intelligent thought.
->
-> --- in **Concrete Mathematics: A Foundation for Computer Science**, by Ronald Graham, Donald Knuth, and Oren Patashnik (1989)
-
 ## English texts
 
 ### [Types of well-founded trees and the homomorphism order](https://arxiv.org/abs/2608.02136) (2026)
